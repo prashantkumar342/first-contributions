@@ -1,3 +1,7 @@
+.env
+.vscode
+.vscode/*
+.vscode/settings.json
 .DS_Store;
 .idea/
 .vs
@@ -391,4 +395,3 @@ desktop.ini
 
 .codegpt
 .qodo
-config.bat
